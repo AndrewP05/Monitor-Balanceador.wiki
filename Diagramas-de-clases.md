@@ -55,6 +55,10 @@ host = localhost
 port = 5001
 server_command = python servidor_secundario.py
 
+## Integración con el Sistema
+
+El Monitor funciona como un componente independiente que complementa la arquitectura del servidor. Mientras que el servidor maneja las solicitudes de los clientes, el Monitor garantiza que el servicio esté siempre disponible, actuando como un supervisor del sistema.
+
 
 # Balanceador
 ![image](https://github.com/user-attachments/assets/9c7bd2ea-28b5-4403-af4f-342894fac874)
