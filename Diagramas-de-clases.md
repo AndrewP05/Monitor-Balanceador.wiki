@@ -6,9 +6,7 @@ El módulo Monitor es responsable de supervisar el estado de los servidores conf
 
 ## Estructura del Diagrama
 
-![Diagrama de Clases - Monitor](
-![image](https://github.com/user-attachments/assets/76cf4be2-7acf-4d28-9f3b-1d97aff3b57c)
-)
+![image](https://github.com/user-attachments/assets/1141f6e0-4bad-4533-9dec-e99fb1de36fe)
 
 El diagrama UML representa la clase `Monitor` dentro de su propio paquete, junto con las dependencias a bibliotecas externas.
 
