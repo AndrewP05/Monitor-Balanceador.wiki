@@ -36,8 +36,8 @@ El balanceador opera siguiendo estos pasos:
 3. **Asignación de servidor**:
    - Si el cliente ya tiene una sesión asignada (sticky session), se verifica si ese servidor sigue activo:
      - Si está activo, se redirige al mismo servidor.
-     - Si no está activo, se asigna un nuevo servidor mediante round-robin.
-   - Si es un nuevo cliente, se asigna un servidor mediante round-robin.
+     - Si no está activo, se asigna un nuevo servidor mediante Least Connections.
+   - Si es un nuevo cliente, se asigna un servidor mediante Least Connections.
 
 4. **Actualización del contador**: Se incrementa el contador de conexiones para el servidor seleccionado.
 
@@ -51,7 +51,7 @@ El balanceador implementa dos estrategias principales:
 
 - **Sticky Sessions**: Mantiene la afinidad de sesión asignando al mismo cliente (identificado por IP) al mismo servidor mientras éste esté disponible.
   
-- **Round-Robin**: Para nuevos clientes o reasignaciones, se distribuyen las conexiones de forma circular entre los servidores disponibles.
+- **Least Connections**: Para nuevos clientes o reasignaciones, se distribuyen las conexiones equitativamente entre los servidores.
 
 ## Gestión de Servidores Activos
 
