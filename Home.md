@@ -1,11 +1,16 @@
-## Aplicativo para ver saldos y movimientos de tarjetas de crédito
-Aplicativo que permite visualizar y filtrar por rango de fecha los movimientos y saldos de las tarjetas de crédito de un cliente, compuesto por los siguientes campos: ID del cliente, Consecutivo tarjeta (Para consulta especifica), rango de fecha. 
+# Aplicativos Para Monitorear servidores
+Aplicativo que permite monitorear el estado de uno o mas servidores, permitiendo el reinicio automático de los mismos.
 ## Herramientas 
 | Requerimientos | Versión |
 | ------------- | ------------- |
 | Python | 3.x o superior |
-| SQLite3 | 3.x o superior |
-| Datetime | 3.x o superior |
+
+# Aplicativos Para Balancear carga de servidores
+Aplicativo que permite balancear la carga de clientes entre servidores, recibiendo las conexiones de los clientes en un puerto especifico y redireccionando las peticiones al servidor indicado 
+## Herramientas 
+| Requerimientos | Versión |
+| ------------- | ------------- |
+| Python | 3.x o superior |
 
 # **Sistemas Distribuidos**  
 
@@ -18,11 +23,7 @@ Aplicativo que permite visualizar y filtrar por rango de fecha los movimientos y
 
 📍 **Bogotá, 2025**  
 
----
-
-## **Aplicativo para ver saldos y movimientos de tarjetas de crédito**  
-
-Esta aplicación permite que los clientes de un banco consulten los movimientos y el saldo de sus tarjetas de crédito, donde pueden buscar por rangos de fecha específicos. El programa tiene una arquitectura Cliente - Servidor y aplica el patrón de diseño MVC (Modelo-Vista-Controlador), asegurando una separación clara entre la lógica de negocio, la interfaz de usuario y la gestión de datos.  
+---  
 
 ## **Instrucciones para Descargar y Ejecutar el Programa en Visual Studio Code IDE 1.97.2**  
 
@@ -41,27 +42,14 @@ Si aún no tienes Visual Studio Code instalado, sigue estos pasos:
 2. Abre Visual Studio Code y selecciona **"Abrir Archivo"**.  
 3. Navega hasta la carpeta donde clonaste el repositorio y ábrelo.  
 
-### **3️⃣ Configurar Dependencias**  
-- La aplicación usa **flet**, **SQLite3** y **Datatime**. Asegúrate de agregar las librerías necesarias en Visual Studio Code:  
-  1. En la terminal de python escribe `pip install flet`.  
- 
-  3. Importamos las librerias 
-```python
-import sqlite3
-import datetime
-
-```
-
-
-### **4️⃣ Ejecutar la Aplicación**  
-1. Entramos al **cmd** y escribimos el comando: `cd ruta del la carpeta cliente-servidor-main`
-2. Luego escribimos `cd Servidor`
-3. Al estar en la carpeta Servidor escribimos `Python Vista/vista.py` donde luego se mostrara que la creación de las tablas y la conexión entre el servidor y la base de datos.
-4. Abrimos otra ventana **cmd** y escribimos de nuevo el comando: `cd ruta del la carpeta cliente-servidor-main`
-5. Luego escribimos `cd Cliente`
-6. Al estar dentro de la carpeta cliente escribimos `cd env/scripts`
-7. Escribimos `.\activate`
-8. Volvemos a la ruta de la carpeta Cliente con el comando `cd ..` el cual pondremos dos veces
-9. Ya en la ruta de la carpeta Cliente escribiremos el siguiente comando: `Python main.py`
-10. Con esto nos mostrara la vista del cliente y tendremos tanto el Servidor como el Cliente ejecutándose
+### **3️⃣ Ejecutar la Aplicación**  
+1. Entramos al **cmd** y escribimos el comando: `cd ruta del la carpeta Monitor-Balanceador`
+2. Luego escribimos `cd env/scripts`
+3. Escribimos `.\activate`
+4. Volvemos a la ruta de la carpeta Monitor-Balanceador con el comando `cd ..` el cual pondremos dos veces
+5. Ya en la ruta de la carpeta Monitor-Balanceador escribiremos el siguiente comando: `Python monitor.py`
+6. Con esto nos mostrara la consola del monitor y nos mostrara el estado de los servidores
+7. Iniciamos otro **cmd** y escribimos el comando: `cd ruta del la carpeta Monitor-Balanceador`
+8. Ya en la ruta de la carpeta Monitor-Balanceador escribiremos el siguiente comando: `Python balanceador.py`
+9. Nos mostrara la consola del balanceador, el puerto donde escucha el balanceador las peticiones del cliente y la redirección a los distintos servidores
 
