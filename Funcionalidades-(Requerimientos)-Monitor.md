@@ -1,4 +1,4 @@
-## **Requerimientos Funcionales Monitor**
+## **Funcionalidades Monitor**
 | Código | Descripción | Usuario | Desarrollador |
 | ------------- | ------------- | ------------- | ------------- | 
 | RF01 | El sistema debe monitorear periódicamente los servidores configurados mediante sockets para verificar su disponibilidad, consultando los parámetros (host, port y server_command) desde un archivo de configuración (config.ini), reiniciando automáticamente aquellos que no respondan utilizando comandos del sistema operativo, generando un registro JSON (active_servers.json) con los servidores activos, y ajustando dinámicamente la frecuencia de monitoreo (1 minuto cuando algún servidor está caído, 5 minutos cuando todos están operativos) para garantizar la alta disponibilidad del servicio sin intervención manual. | N/A | Andres Puentes - Brian Amezquita |
